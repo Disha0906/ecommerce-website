@@ -1,0 +1,169 @@
+ /* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #ffd3b5, #ff9a8b); /* Soft peachy gradient background */
+    color: #fff;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  
+  header {
+    background: rgb(23, 23, 23);
+    color: #fff;
+    text-align: center;
+    padding: 3rem 1rem; /* More padding for a "cushioned" look */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 15px 15px 0 0; /* Rounded corners on top */
+  }
+  
+  h1 {
+    font-size: 36px;
+    margin-top: 0;
+    font-weight: 700;
+    color: #ff7b9d; /* Soft pink color for the title */
+    text-transform: uppercase; /* Make the title bold and clean */
+    letter-spacing: 2px;
+  }
+  
+  /* Form Styling */
+  form {
+    background-color: #fff;
+    width: 400px;
+    padding: 40px;
+    border-radius: 12px; /* Rounded corners */
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+    margin: 50px auto;
+    text-align: center;
+  }
+  
+  form label {
+    display: block;
+    margin-bottom: 8px;
+    text-align: left;
+    color: #555;
+  }
+  
+  form input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  form input:focus {
+    border-color: #ff7b9d; /* Soft pink on focus */
+    box-shadow: 0 0 10px rgba(255, 123, 157, 0.5); /* Glow effect */
+  }
+  
+  form .link {
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  form .link a {
+    color: #ff7b9d; /* Soft pink for the link */
+    font-weight: bold;
+    text-decoration: none;
+  }
+  
+  form .link a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Navigation Bar Styling */
+  nav {
+    background-color: #ff7b9d; /* Cute pink background */
+    padding: 12px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-radius: 0 0 15px 15px; /* Rounded corners on the bottom */
+  }
+  
+  nav ul {
+    list-style-type: none;
+    text-align: center;
+  }
+  
+  nav ul li {
+    display: inline;
+    margin: 0 15px;
+  }
+  
+  nav ul li a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-size: 18px;
+    font-weight: 600;
+    padding: 10px 20px;
+    transition: color 0.3s ease, background-color 0.3s ease;
+    border-radius: 25px;
+    text-transform: uppercase;
+  }
+  
+  nav ul li a:hover {
+    background-color: white;
+    color: #ff7b9d; /* Change text color to soft pink on hover */
+    transform: scale(1.05); /* Slight scale effect on hover for a cute feel */
+  }
+  
+  /* Footer Styling */
+  footer {
+    background-color: rgb(23, 23, 23);
+    padding: 20px;
+    text-align: center;
+    border-radius: 15px 15px 0 0; /* Rounded corners on top */
+  }
+  
+  footer p {
+    color: #fff;
+    font-size: 14px;
+  }
+  
+  footer p a {
+    color: #fff;
+    text-decoration: none;
+  }
+  
+  footer p a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Mobile Responsiveness */
+  @media (max-width: 768px) {
+    h1 {
+      font-size: 28px;
+    }
+  
+    form {
+      width: 90%;
+      padding: 20px;
+    }
+  
+    form input {
+      font-size: 14px;
+    }
+  
+    nav ul li {
+      display: block;
+      margin: 10px 0;
+    }
+  
+    nav ul li a {
+      font-size: 16px;
+      padding: 8px 18px;
+    }
+  }
+  
